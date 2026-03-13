@@ -1,0 +1,1111 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EPB TBOX IB VCU GW IEBS ESP
+VAL_TABLE_ VS_IbSwVers11 87 "W" ;
+VAL_TABLE_ VS_IbSwVers00 72 "H" ;
+VAL_TABLE_ VS_IbSwVersPoint 46 "." ;
+VAL_TABLE_ VS_IbSwVers 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_TABLE_ VS_IbSwVers1 87 "W" ;
+VAL_TABLE_ VS_IbSwVers0 83 "S" ;
+VAL_TABLE_ VS_EspSwVers11 87 "W" ;
+VAL_TABLE_ VS_EspSwVers00 72 "H" ;
+VAL_TABLE_ VS_EspSwVersPoint 46 "." ;
+VAL_TABLE_ VS_EspSwVers 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_TABLE_ VS_EspSwVers1 87 "W" ;
+VAL_TABLE_ VS_EspSwVers0 83 "s" ;
+VAL_TABLE_ VS_TboxTboxLocalTiVldSts 1 "Invalid" 0 "Valid" ;
+VAL_TABLE_ VS_GwACC_ACCEPBrequest 1 "Invalid" 0 "No Request" ;
+VAL_TABLE_ VS_GwCdcBrkPedlModSet 3 "Reserved" 2 "运动模式" 1 "舒适模式" 0 "No Request" ;
+VAL_TABLE_ VS_GwCdcEspFctSet 3 "Reserved" 2 "On" 1 "Off" 0 "No Request" ;
+VAL_TABLE_ VS_GwTmsAcEnvtlTVldSts 1 "Invalid" 0 "Valid" ;
+VAL_TABLE_ VS_GwBcmPwrStsFb 3 "Start" 2 "ON" 1 "FBLPower" 0 "OFF" ;
+VAL_TABLE_ VS_GwBcmDrvrDoorSts 1 "Open" 0 "Close" ;
+VAL_TABLE_ VS_GwACC_AEBCtrlType 6 "RCTB(后向横向AEB)" 5 "FCTB(前向横向AEB)" 4 "EBA(制动辅助)" 3 "AEBCyclist(AEB骑行者)" 2 "AEBVRU(AEB行人)" 1 "AEBC&U(AEB车辆)" 0 "No request" ;
+VAL_TABLE_ VS_GwACC_AEBVehilceHoldReq 1 "hold" 0 "No hold" ;
+VAL_TABLE_ VS_GwACC_ABAlevel 3 "level3" 2 "level2" 1 "level1" 0 "level0" ;
+VAL_TABLE_ VS_GwACC_AWBlevel 5 "level5" 4 "level4" 3 "level3" 2 "level2" 1 "level1" 0 "no level" ;
+VAL_TABLE_ VS_GwReq 1 "request" 0 "No request" ;
+VAL_TABLE_ VS_GwACC_ACCMode 6 "Stand Wait mode" 5 "Override" 4 "Brake Only mode" 3 "Active Control mode" 2 "Standby mode" 1 "Passive mode" 0 "Off mode" ;
+VAL_TABLE_ VS_GwActv 1 "active" 0 "not active" ;
+VAL_TABLE_ VS_GwACC_DecToStop 1 "demand" 0 "no demand" ;
+VAL_TABLE_ VS_GwSrsDrvrBucSwtSts 3 "Not used" 2 "Not used" 1 "Unbuckled" 0 "Buckled" ;
+VAL_TABLE_ VS_EpbAvl 1 "available" 0 "Not available" ;
+VAL_TABLE_ VS_EpbReq 1 "request" 0 "Not request" ;
+VAL_TABLE_ VS_ESP_QDCACC 3 "reserved" 2 "reserved" 1 "error" 0 "No error" ;
+VAL_TABLE_ VS_ESP_BrakeOverHeatBrkDiscTemp 1 "temp too high" 0 "not high" ;
+VAL_TABLE_ VS_ESP_BrakeForce 1 "have brake force" 0 "no brake force" ;
+VAL_TABLE_ VS_EspMstCvlTarVolFlowExtVld 2 "ERREmergencyBA" 1 "ERR" 0 "OFF" ;
+VAL_TABLE_ VS_EspABSActiveIB 1 "ABSactive" 0 "noABS" ;
+VAL_TABLE_ VS_EspFBIndngActv 2 "Active" 1 "Hold" 0 "Inactive" ;
+VAL_TABLE_ VtStg_VCU_VcuMbRgnWhlVldSts 2 "故障:Faulty" 1 "一般:Normal
+
+" 0 "未初始化:Notintialized
+
+" ;
+VAL_TABLE_ VtStg_VCU_BrkgRgnMaxWhlVldSts 2 "故障:Faulty" 1 "一般:Normal
+
+" 0 "未初始化:Notintialized
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuVehicleType 2 "EV" 1 "Hybrid
+
+" 0 "Combustion Engine
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuTrlrModActvSts 3 "Reserved" 2 "激活:active
+
+" 1 "未激活:not Active
+
+" 0 "无效:Invalid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuCrpFctSts 3 "Reserved" 2 "OFF
+
+" 1 "ON
+
+" 0 "无效:Invalid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuObdType 1 "CN6-OBD" 0 "Non-OBD
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuDecToStopReq 1 "要求:demand" 0 "不要求:nodemand
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuTarGearPosn 5 "预留" 4 "D档
+
+" 3 "N档
+
+" 2 "R档
+
+" 1 "P档
+
+" 0 "Invalid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuSimnEpbSwtStsVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuSimnEpbSwtSts 1 "apply" 0 "No Request
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuPfccCdn 1 "激活:Achieved" 0 "没激活 Not Achieved
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuWarmCycl 1 "请求:request" 0 "没请求 Not request
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuDrvCycl 1 "请求:request" 0 "未请求 Not request
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuEpbReqVld 1 "无效:Invalid" 0 "有效:Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuEpbReq 2 "释放:release" 1 "请求:apply
+
+" 0 "没请求:No Request
+
+" ;
+VAL_TABLE_ VtStg_VcuCalcnAccrPedlPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuAccrPedlPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuAccrMod 3 "慢速:Slow" 2 "快速:Fast
+
+" 1 "一般:Normal
+
+" 0 "无效 Invalid
+
+" ;
+VAL_TABLE_ VtStg_VCU_ReMotSpdVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuReWhlReqTqVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuReWhlActTqVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuRdySts 1 "Ready" 0 "noReady
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuGearPosn 5 "reserved" 4 "D档" 3 "N档
+
+" 2 "R档
+
+" 1 "P档
+
+" 0 "无效 Invalid
+
+" ;
+VAL_TABLE_ VtStg_VCU_VcuVehGearPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ EspReWhlDecTarTq : 0|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+
+BO_ 962 EPB_3C2: 64 EPB
+ SG_ ESPCrcChk3C2 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ESPCrcCntr3C2 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EpbCdpTarAx : 39|8@0+ (0.048,-7.968) [-7.968|4.272] "m/s2" Vector__XXX
+ SG_ EspEpbReqAvl : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EpbCdpReq : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EpbSts : 7|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ EpbFailrSts : 1|2@0+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 680 GW_2A8: 64 GW
+ SG_ TmsAcEnvtlTVld : 432|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TmsAcEnvtlT : 39|8@0+ (0.5,-40) [-40|87.5] "℃" Vector__XXX
+
+BO_ 853 GW_355: 64 GW
+ SG_ EmsClrIbDiagInfo : 139|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EmsClrEspDiagInfo : 137|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EmsEngLoad : 127|8@0+ (0.392,0) [0|99.568] "%" Vector__XXX
+
+BO_ 775 GW_307: 64 GW
+ SG_ ACC_CRCCheck_307 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ACC_RollingCounter_307 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ ACC_ACCEPBrequest : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 609 ESP_261: 16 ESP
+ SG_ ESP_LatAcceloffset : 95|8@0+ (0.1,-12.7) [-12.7|12.7] "m/s2" Vector__XXX
+ SG_ ESP_LongAcceloffset : 73|10@0+ (0.03125,-16) [-16|15.90625] "m/s2" Vector__XXX
+ SG_ ESP_YawRateoffset : 71|14@0+ (0.01,-81.91) [-81.91|81.91] "degree/s" Vector__XXX
+
+BO_ 80 GW_050: 8 GW
+ SG_ SrsCvcChk050 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SrsCvcCntr050 : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ SrsDrvrBucSwtSts : 15|2@0+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 517 GW_205: 64 GW
+ SG_ EmsEngCoolanT : 143|8@0+ (0.75,-48) [-48|142.5] "℃" Vector__XXX
+ SG_ EmsCoolanTErr : 122|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmsEngineSpeedErr : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmsEngSpd : 23|16@0+ (0.25,0) [0|16383.75] "rom" Vector__XXX
+
+BO_ 722 GW_2D2: 64 GW
+ SG_ CdcCvcChk2D2 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CdcCvcCntr2D2 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ CdcBrkPedlModSet : 431|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ CdcTotMila : 399|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ CdcEspFctSet : 273|2@0+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 648 GW_288: 8 GW
+ SG_ BcmCrcChk288 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BcmCrcCntr288 : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ BcmPwrStsFb : 43|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ BdcDrvrSts : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BcmDrvrDoorSts : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 384 GW_180: 8 GW
+ SG_ EspCrcChk180 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspCrcCntr180 : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EpsSasSteerAgVld : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspSteerAgSensFilr : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspSasCalSts : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EpsSasSteerAg : 7|16@0+ (0.1,0) [-780|780] "degree" Vector__XXX
+
+BO_ 978 GW_3D2: 64 GW
+ SG_ EspCrcChk3D2Bkp : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EspCrcCntr3D2Bkp : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EpbCdpTarAxBkp : 39|8@0+ (0.048,-7.968) [-7.968|4.272] "m/s2" Vector__XXX
+ SG_ EspEpbReqAvlBkp : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EpbCdpReqBkp : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EpbStsBkp : 7|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ EpbFailStsBkp : 1|2@0+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 759 TBOX_2F7: 64 TBOX
+ SG_ TboxLocalTiVld : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TboxLocalTiSec : 45|6@0+ (1,0) [0|63] "second" Vector__XXX
+ SG_ TboxLocalTiMins : 37|6@0+ (1,0) [0|63] "minute" Vector__XXX
+ SG_ TboxLocalTiHr : 28|5@0+ (1,0) [0|31] "hour" Vector__XXX
+ SG_ TboxLocalTiDate : 20|5@0+ (1,0) [0|31] "day" Vector__XXX
+ SG_ TboxLocalTiMth : 11|4@0+ (1,0) [0|15] "month" Vector__XXX
+ SG_ TboxLocalTiYear : 7|8@0+ (1,2000) [2000|2255] "year" Vector__XXX
+
+BO_ 1738 IB_6CA: 8 IB
+ SG_ IbDtc2Sts : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc2LoByte : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc2MidByte : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc2HiByte : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc1Sts : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc1LoByte : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc1MidByte : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbDtc1HiByte : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1706 ESP_6AA: 8 ESP
+ SG_ EspDtc2Sts : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc2LoByte : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc2MidByte : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc2HiByte : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc1Sts : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc1LoByte : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc1MidByte : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspDtc1HiByte : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1526 IB_5F6: 16 IB
+ SG_ IbHwVers6 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbHwVers5 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbHwVers4 : 103|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IbHwVers3 : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbHwVers2 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbHwVers1 : 79|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbHwVers0 : 71|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers6 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers5 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers4 : 39|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IbSwVers3 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers2 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers1 : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IbSwVers0 : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+
+BO_ 523 ESP_20B: 48 ESP
+ SG_ EspCrcChk20B : 375|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EpCycCntr20B : 363|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESP_QDCACC : 279|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_AWBavailable : 271|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_BrakeOverHeatBrakeDiscTemp : 270|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_CDD_Active : 269|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_CDD_Available : 268|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_BrakeForce : 263|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_ABAactive : 262|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_ABAavailable : 261|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_PrefillActive : 260|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_PrefillAvailable : 259|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_AEBAvailable : 258|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_AEBdecActive : 257|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_AWBactive : 256|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 466 ESP_1D2: 64 Vector__XXX
+ SG_ ESPCrcChk1D2 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ESPCrcCntr1D2 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspMstCvlTarVolFlowExtVld : 77|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ ABSActiveIB : 75|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspMstCylTarVolFlowExt : 63|16@0+ (0.00781,-252) [-252|252] "ml/s" Vector__XXX
+ SG_ EspMstCylTarBrkP : 45|10@0+ (0.25,0) [0|250] "Bar" Vector__XXX
+ SG_ EspMstCylTarBrkPVld : 51|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ EspFBIndngActv : 49|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ EspVirtMstCylTarBrkPVld : 47|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ EspVirtMstCylTarBrkP : 25|10@0+ (0.25,0) [0|250] "Bar" Vector__XXX
+ SG_ EspEstimdWhlBrkPMax : 17|8@0+ (1,0) [0|250] "Bar" Vector__XXX
+ SG_ EspMstCylBrkPIB : 13|10@0+ (0.3,-30) [-30|276.6] "Bar" Vector__XXX
+ SG_ EspMstCylBrkPVldIB : 19|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ EspVehSpdVldIB : 15|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ EspVehSpdIB : 7|8@0+ (1.44,0) [0|360] "km/h" Vector__XXX
+
+BO_ 706 IB_2C2: 64 IB
+ SG_ IbCrcChk2C2 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IbCycCntr2C2 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ IBFBldngPotl : 119|8@0+ (0.5,0) [0|125] "Bar" Vector__XXX
+ SG_ IBMstCyRunoutP : 102|8@0+ (1,0) [0|255] "Bar" Vector__XXX
+ SG_ IBMstCyRunoutPVld : 110|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ IBFBldngPotlVld : 108|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ IBResiPRednMod : 106|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ IBeBDiagActv : 103|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IBExtBrkReqAvl : 95|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ IBExtBrkReqActv : 93|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IBeBEspCmptvIdx : 92|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ IBHBCReq : 88|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IBBrkPedlTrvlAct : 77|12@0+ (0.01563,-5) [-5|47] "mm" Vector__XXX
+ SG_ IBBrkPedlTrvlActVld : 81|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ iBoosterMilReq : 78|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IBBrkPedlModSts : 52|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ iBoosterClrDiagInfo : 55|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ IBBrkPedlModSwtAvl : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IbBrkPedlTrvlDrvrVld : 31|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ IbBrkLiOnReq : 29|2@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IbWrng : 27|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ IbBrkPedlTrvlDrvr : 11|12@0+ (0.01563,-5) [-5|47] "mm" Vector__XXX
+ SG_ IbBrkPedlStsGbVld : 15|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ IbBrkPedlStsGb : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 580 GW_244: 64 GW
+ SG_ ADS_CRCCheck_244 : 439|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ADS_RollingCounter_244 : 427|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ ACC_AEBCtrlType : 104|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ ACC_AWBActive : 95|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_PrefillActive : 94|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_AEBVehilceHoldReq : 90|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_AEBActive : 87|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_ABAlevel : 86|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ACC_ABAActive : 84|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_AWBlevel : 83|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ ACC_AEBTargetDeceleraiton : 71|16@0+ (0.0005,-16) [-16|16] "m/s2" Vector__XXX
+ SG_ ACC_Driveoff_Request : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_ACCMode : 54|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ ACC_CDDActive : 44|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_DecToStop : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACC_ACCTargetAcceleration : 7|8@0+ (0.05,-5) [-5|7.75] "m/s2" Vector__XXX
+
+BO_ 433 VCU_1B1: 64 VCU
+ SG_ VcuCrcChk1B1 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VcuCvcCntr1B1 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ VcuAccrPedlPosnE : 311|8@0+ (0.39,0) [0|99.45] "%" Vector__XXX
+ SG_ VcuAccrPedlPosnD : 303|8@0+ (0.39,0) [0|99.45] "%" Vector__XXX
+ SG_ VcuMbRgnWhlVldSts : 287|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ BrkgRgnMaxWhlVldSts : 285|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ BrkgRgnMaxWhl : 271|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ VcuMbRgnWhl : 255|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ VcuVehicleType : 245|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VcuTrlrModActvSts : 243|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VcuCrpFctSts : 241|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VcuObdType : 239|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuDecToStopReq : 238|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuTarGearPosn : 237|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ VcuSimnEpbSwtStsVld : 234|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuSimnEpbSwtSts : 233|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VcuPfccCdn : 227|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuWarmCycl : 226|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuDrvCycl : 225|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuEpbReqVld : 224|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuEpbReq : 223|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VcuCalcnAccrPedlPosnVld : 217|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuAccrPedlPosnVld : 216|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuCalcnAccrPedlPosn : 201|10@0+ (0.1,0) [0|102.3] "%" Vector__XXX
+ SG_ VcuAccrPedlPosn : 195|10@0+ (0.1,0) [0|102.3] "%" Vector__XXX
+ SG_ VcuAccrMod : 198|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ ReMotSpdVld : 182|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ReMotSpd : 167|16@0+ (1,-20000) [-20000|45535] "rom" Vector__XXX
+ SG_ VcuReWhlActTo : 39|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ VcuReWhlReqTo : 87|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ VcuReWhlReqTqVld : 12|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuReWhlActTqVld : 9|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuRdySts : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VcuGearPosn : 5|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ VcuVehGearPosnVld : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 450 ESP_1C2: 64 ESP
+ SG_ EspCrcChk1C2 : 503|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EspCycCntr1C2 : 491|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspHydBrkReqTq : 471|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ EspDrvrBrkReqTq : 455|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ EspCycChk1C2Seg6 : 447|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspCycCntr1C2Seg6 : 435|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ MbRgnTarWhl : 423|16@0+ (1,-32768) [-32768|32766] "Nm" Vector__XXX
+ SG_ EspWrng : 402|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspVdcActvSts : 414|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MbRgnTarWhlQlfr : 413|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspMilReq : 411|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAvhErr : 410|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspHbbFctSts : 409|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspHbbActSts : 407|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCdpAvl : 406|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCdpActv : 405|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspClrDiagInfo : 404|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspSysSts : 399|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspBrkLiOnReq : 397|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspBrkSysTOver : 388|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCycChk1C2Seg5 : 383|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspEpbReqVld : 374|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspEpbReq : 373|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspCycCntr1C2Seg5 : 371|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspAVH_off : 367|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspHHCActive : 366|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspDragTqCtrlAvl : 362|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAutoHoldAvl : 355|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAutoHoldStb : 354|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAutoHoldActvSts : 353|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspVehStandstill : 351|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspReWhlIncTarTq : 335|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ EspCycChk1C2Seg4 : 319|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspYawAgSpdVld : 311|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCycCntr1C2Seg4 : 307|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspYawAgSpd : 293|14@0+ (0.01,-81.91) [-81.91|81.91] "deg/s" Vector__XXX
+ SG_ EspReWhlDecTarTq : 271|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ EspCycChk1C2Seg3 : 255|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspCycCntr1C2Seg3 : 243|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ WhlSpdReLePls : 239|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ WhlSpdReRiPls : 231|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ WhlSpdFrntRiPls : 223|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ WhlSpdFrntLePls : 215|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspCycChk1C2Seg2 : 191|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ESP_ASAOffset : 175|12@0+ (0.1,-201) [-201|201] "degree" Vector__XXX
+ SG_ EspCycCntr1C2Seg2 : 179|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ WhlSpdLeFrntData : 148|13@0+ (0.05625,0) [0|460.74375] "km/h" Vector__XXX
+ SG_ WhlSpdLeFrntDataVld : 151|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WhlSpdLeFrntDir : 150|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ WhlSpdRiFrntData : 132|13@0+ (0.05625,0) [0|460.74375] "km/h" Vector__XXX
+ SG_ WhlSpdRiFrntDataVld : 135|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WhlSpdRiFrntDir : 134|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ EspCycChk1C2Seg1 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspCycCntr1C2Seg1 : 115|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspVehSpd : 100|13@0+ (0.05625,0) [0|460.74375] "km/h" Vector__XXX
+ SG_ EspVehSpdVld : 101|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspLgtAccel : 85|13@0+ (0.01,-32) [-32|49.91] "m/s2" Vector__XXX
+ SG_ EspLgtAccelVld : 88|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspEbdFailr : 87|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspEbdActvSts : 86|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspMstCylBrkP : 71|12@0+ (0.1,0) [0|409.5] "Bar" Vector__XXX
+ SG_ EspMstCylBrkPVld : 75|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAbsFailr : 73|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspAbsActv : 72|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCycChk1C2Seg0 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EspActvSts : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspFctOpenSts : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspTcsFail : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspTcsActvSts : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspCvcCntr1C2Sea0 : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EspLatAccel : 36|13@0+ (0.01,-32) [-32|49.91] "m/s2" Vector__XXX
+ SG_ EspLatAccelVld : 39|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspReWhlDecTarTqActv : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EspReWhlIncTarTqActv : 37|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WhlSpdLeReData : 20|13@0+ (0.05625,0) [0|460.74375] "km/h" Vector__XXX
+ SG_ WhlSpdLeReDataVld : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WhlSpdLeReDir : 22|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ WhlSpdRiReData : 4|13@0+ (0.05625,0) [0|460.74375] "km/h" Vector__XXX
+ SG_ WhlSpdRiReDataVld : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WhlSpdRiReDir : 6|2@0+ (1,0) [0|1] "" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+CM_ BO_ 962 "电子手刹相关交互数据";
+CM_ SG_ 962 ESPCrcChk3C2 "3C2帧报文校验";
+CM_ SG_ 962 ESPCrcCntr3C2 "3C2帧报文0-15计数";
+CM_ SG_ 962 EpbCdpTarAx "CDP目标减速度";
+CM_ SG_ 962 EspEpbReqAvl "EPB外部请求可用";
+CM_ SG_ 962 EpbCdpReq "CDP功能请求";
+CM_ SG_ 962 EpbSts "EPB状态";
+CM_ SG_ 962 EpbFailrSts "EPB故障状态";
+CM_ BO_ 680 "车外温度参数";
+CM_ SG_ 680 TmsAcEnvtlTVld "车外温度有效";
+CM_ SG_ 680 TmsAcEnvtlT "车外温度信号";
+CM_ BO_ 775 "EPB介入请求参数";
+CM_ SG_ 775 ACC_CRCCheck_307 "ACC_307校验和";
+CM_ SG_ 775 ACC_RollingCounter_307 "ACC_307计数器";
+CM_ SG_ 775 ACC_ACCEPBrequest "EPB介入请求";
+CM_ BO_ 609 "ESP加速度补偿值";
+CM_ SG_ 609 ESP_LatAcceloffset "横向加速度补偿值";
+CM_ SG_ 609 ESP_LongAcceloffset "纵向加速度补偿值";
+CM_ SG_ 609 ESP_YawRateoffset "横摆角速度补偿值";
+CM_ BO_ 80 "主驾安全带状态参数";
+CM_ SG_ 80 SrsCvcChk050 "050帧报文校验";
+CM_ SG_ 80 SrsCvcCntr050 "050帧报文计数";
+CM_ SG_ 80 SrsDrvrBucSwtSts "主驾驶安全带扣状态";
+CM_ BO_ 722 "CDC设置iBooster踏板感模式参数";
+CM_ SG_ 722 CdcCvcChk2D2 "2D2帧报文校验";
+CM_ SG_ 722 CdcCvcCntr2D2 "2D2帧报文计数";
+CM_ SG_ 722 CdcBrkPedlModSet "制动踏板感模式设置";
+CM_ SG_ 722 CdcTotMila "总里程信号";
+CM_ SG_ 722 CdcEspFctSet "ESP功能设置状态";
+CM_ BO_ 648 "主驾状态相关参数";
+CM_ SG_ 648 BcmCrcChk288 "288帧报文校验";
+CM_ SG_ 648 BcmCrcCntr288 "288帧报文计数";
+CM_ SG_ 648 BcmPwrStsFb "电源状态反馈";
+CM_ SG_ 648 BdcDrvrSts "主驾驶人员状态";
+CM_ SG_ 648 BcmDrvrDoorSts "左前门状态";
+CM_ BO_ 384 "ESP转向相关参数";
+CM_ SG_ 384 EspCrcChk180 "180帧报文校验";
+CM_ SG_ 384 EspCrcCntr180 "180帧报文计数";
+CM_ SG_ 384 EpsSasSteerAgVld "方向盘转向有效";
+CM_ SG_ 384 EspSteerAgSensFilr "转角传感器失效";
+CM_ SG_ 384 EspSasCalSts "SAS标定状态";
+CM_ SG_ 384 EpsSasSteerAg "方向盘转向角度";
+CM_ BO_ 759 "日期（本地时间年月日时分秒）";
+CM_ SG_ 759 TboxLocalTiVld "本地时间有效位";
+CM_ SG_ 759 TboxLocalTiSec "本地时间秒";
+CM_ SG_ 759 TboxLocalTiMins "本地时间分";
+CM_ SG_ 759 TboxLocalTiHr "本地时间时";
+CM_ SG_ 759 TboxLocalTiDate "本地时间日";
+CM_ SG_ 759 TboxLocalTiMth "本地时间月";
+CM_ SG_ 759 TboxLocalTiYear "本地时间年";
+CM_ BO_ 1738 "iBooster故障DTC";
+CM_ SG_ 1738 IbDtc2Sts "IB的DTC2状态";
+CM_ SG_ 1738 IbDtc2LoByte "IB的DTC2低字节";
+CM_ SG_ 1738 IbDtc2MidByte "IB的DTC2中字节";
+CM_ SG_ 1738 IbDtc2HiByte "IB的DTC2高字节";
+CM_ SG_ 1738 IbDtc1Sts "IB的DTC1状态";
+CM_ SG_ 1738 IbDtc1LoByte "IB的DTC1低字节";
+CM_ SG_ 1738 IbDtc1MidByte "IB的DTC1中字节";
+CM_ SG_ 1738 IbDtc1HiByte "IB的DTC1高字节";
+CM_ BO_ 1706 "ESP故障DTC";
+CM_ SG_ 1706 EspDtc2Sts "ESP的DTC2状态";
+CM_ SG_ 1706 EspDtc2LoByte "ESP的DTC2低字节";
+CM_ SG_ 1706 EspDtc2MidByte "ESP的DTC2中字节";
+CM_ SG_ 1706 EspDtc2HiByte "ESP的DTC2高字节";
+CM_ SG_ 1706 EspDtc1Sts "ESP的DTC1状态";
+CM_ SG_ 1706 EspDtc1LoByte "ESP的DTC1低字节";
+CM_ SG_ 1706 EspDtc1MidByte "ESP的DTC1中字节";
+CM_ SG_ 1706 EspDtc1HiByte "ESP的DTC1高字节";
+CM_ BO_ 1526 "iBooster软件版本";
+CM_ SG_ 1526 IbHwVers6 "IB软件版本号Z";
+CM_ SG_ 1526 IbHwVers5 "IB软件版本号.";
+CM_ SG_ 1526 IbHwVers4 "IB软件版本号Y";
+CM_ SG_ 1526 IbHwVers3 "IB软件版本号.";
+CM_ SG_ 1526 IbHwVers2 "IB软件版本号X";
+CM_ SG_ 1526 IbHwVers1 "IB软件版本号W";
+CM_ SG_ 1526 IbHwVers0 "IB软件版本号H";
+CM_ SG_ 1526 IbSwVers6 "IB软件版本号Z";
+CM_ SG_ 1526 IbSwVers5 "IB软件版本号.";
+CM_ SG_ 1526 IbSwVers4 "IB软件版本号Y";
+CM_ SG_ 1526 IbSwVers3 "IB软件版本号.";
+CM_ SG_ 1526 IbSwVers2 "IB软件版本号X";
+CM_ SG_ 1526 IbSwVers1 "IB软件版本号W";
+CM_ SG_ 1526 IbSwVers0 "IB软件版本号S";
+CM_ BO_ 1492 "ESP软件版本";
+CM_ SG_ 1492 EspSwVers6 "ESP软件版本号ZESP软件版本号Z";
+CM_ SG_ 1492 EspSwVers5 "ESP软件版本号.ESP软件版本号.";
+CM_ SG_ 1492 EspSwVers4 "ESP软件版本号YESP软件版本号Y";
+CM_ SG_ 1492 EspSwVers3 "ESP软件版本号.ESP软件版本号.";
+CM_ SG_ 1492 EspSwVers2 "ESP软件版本号XESP软件版本号X";
+CM_ SG_ 1492 EspSwVers1 "ESP软件版本号WESP软件版本号W";
+CM_ SG_ 1492 EspSwVers0 "ESP软件版本号HESP软件版本号S";
+CM_ BO_ 523 "ESP自动制动相关参数";
+CM_ SG_ 523 EspCrcChk20B "20B帧报文校验";
+CM_ SG_ 523 EpCycCntr20B "20B帧报文0-15计数";
+CM_ SG_ 523 ESP_QDCACC "ESP检测到ACC发出的信息有错误(例如checksum,alivecouner,timeout)";
+CM_ SG_ 523 ESP_AWBavailable "AWB(自动警告制动)有效";
+CM_ SG_ 523 ESP_BrakeOverHeatBrakeDiscTemp "制动盘过热";
+CM_ SG_ 523 ESP_CDD_Active "CDD（减速度控制）激活";
+CM_ SG_ 523 ESP_CDD_Available "CDD（减速度控制）可用";
+CM_ SG_ 523 ESP_BrakeForce "制动系统压力";
+CM_ SG_ 523 ESP_ABAactive "ABA(自动制动辅助)激活";
+CM_ SG_ 523 ESP_ABAavailable "ABA(自动制动辅助)可用";
+CM_ SG_ 523 ESP_PrefillActive "预制动激活";
+CM_ SG_ 523 ESP_PrefillAvailable "预制动有效";
+CM_ SG_ 523 ESP_AEBAvailable "AEB(自动制动辅助)可用";
+CM_ SG_ 523 ESP_AEBdecActive "AEB(自动紧急制动)激活";
+CM_ SG_ 523 ESP_AWBactive "AWB(自动警告制动)激活";
+CM_ BO_ 466 "ESP与iBooster交互相关参数";
+CM_ SG_ 466 ESPCrcChk1D2 "1D2帧报文校验";
+CM_ SG_ 466 ESPCrcCntr1D2 "1D2帧报文0-15计数";
+CM_ SG_ 466 EspMstCvlTarVolFlowExtVld "外部制动请求制动主缸目标流量有效";
+CM_ SG_ 466 ABSActiveIB "ABS激活（IB）";
+CM_ SG_ 466 EspMstCylTarVolFlowExt "外部制动请求制动主缸目标流量";
+CM_ SG_ 466 EspMstCylTarBrkP "制动主缸目标压力";
+CM_ SG_ 466 EspMstCylTarBrkPVld "制动主缸目标压力有效";
+CM_ SG_ 466 EspFBIndngActv "协调助力工作状态";
+CM_ SG_ 466 EspVirtMstCylTarBrkPVld "虚拟主缸压力有效";
+CM_ SG_ 466 EspVirtMstCylTarBrkP "虚拟主缸压力";
+CM_ SG_ 466 EspEstimdWhlBrkPMax "估算轮端压力的最大值";
+CM_ SG_ 466 EspMstCylBrkPIB "制动主缸压力信号(IB)";
+CM_ SG_ 466 EspMstCylBrkPVldIB "制动主缸压力信号有效(IB)";
+CM_ SG_ 466 EspVehSpdVldIB "车速有效(IB)";
+CM_ SG_ 466 EspVehSpdIB "车速信号(IB)";
+CM_ BO_ 706 "iBooster相关参数";
+CM_ SG_ 706 IBFBldngPotl "协调助力剩余量";
+CM_ SG_ 706 IBMstCyRunoutP "制动主缸拐点压力";
+CM_ SG_ 706 IBMstCyRunoutPVld "制动主缸拐点压力有效";
+CM_ SG_ 706 IBFBldngPotlVld "协调助力剩余量有效";
+CM_ SG_ 706 IBResiPRednMod "残余压力工作状态";
+CM_ SG_ 706 IBeBDiagActv "iBooster诊断模式";
+CM_ SG_ 706 IBExtBrkReqAvl "外部制动请求可用";
+CM_ SG_ 706 IBExtBrkReqActv "外部制动请求标志";
+CM_ SG_ 706 IBeBEspCmptvIdx "iBooster与ESC软件兼容性指标";
+CM_ SG_ 706 IBHBCReq "HBC请求";
+CM_ SG_ 706 IBBrkPedlTrvlAct "实际制动踏板行程";
+CM_ SG_ 706 IBBrkPedlTrvlActVld "实际制动踏板行程有效";
+CM_ SG_ 706 iBoosterMilReq "iBoosterMIL请求";
+CM_ SG_ 706 IBBrkPedlModSts "制动踏板感模式状态";
+CM_ SG_ 706 iBoosterClrDiagInfo "iBooster清故障信息";
+CM_ SG_ 706 IBBrkPedlModSwtAvl "制动踏板模式切换可用";
+CM_ SG_ 706 IbBrkPedlTrvlDrvrVld "IB制动踏板机械行程有效";
+CM_ SG_ 706 IbBrkLiOnReq "IB制动灯点亮请求";
+CM_ SG_ 706 IbWrng "IB警示信号";
+CM_ SG_ 706 IbBrkPedlTrvlDrvr "IB制动踏板机械行程";
+CM_ SG_ 706 IbBrkPedlStsGbVld "IB制动踏板状态有效";
+CM_ SG_ 706 IbBrkPedlStsGb "IB制动踏板状态(国标)";
+CM_ BO_ 580 "ADS请求相关参数";
+CM_ SG_ 580 ADS_CRCCheck_244 "ADS_244校验和";
+CM_ SG_ 580 ADS_RollingCounter_244 "ADS_244计数器";
+CM_ SG_ 580 ACC_AEBCtrlType "AEB请求类型";
+CM_ SG_ 580 ACC_AWBActive "AWB激活";
+CM_ SG_ 580 ACC_PrefillActive "AEB预填充请求";
+CM_ SG_ 580 ACC_AEBVehilceHoldReq "AEB停车保压请求";
+CM_ SG_ 580 ACC_AEBActive "AEB减速激活";
+CM_ SG_ 580 ACC_ABAlevel "ABA等级";
+CM_ SG_ 580 ACC_ABAActive "ABA激活";
+CM_ SG_ 580 ACC_AWBlevel "AWB等级";
+CM_ SG_ 580 ACC_AEBTargetDeceleraiton "AEB目标减速度";
+CM_ SG_ 580 ACC_Driveoff_Request "ACC起步请求";
+CM_ SG_ 580 ACC_ACCMode "ACC工作模式";
+CM_ SG_ 580 ACC_CDDActive "ACC减速激活";
+CM_ SG_ 580 ACC_DecToStop "ACC停车请求";
+CM_ SG_ 580 ACC_ACCTargetAcceleration "ACC目标加速度值";
+CM_ BO_ 433 "整车相关参数";
+CM_ SG_ 433 VcuAccrPedlPosnE "加速踏板E路位置";
+CM_ SG_ 433 VcuAccrPedlPosnD "加速踏板D路位置";
+CM_ SG_ 433 VcuMbRgnWhlVldSts "制动能量回收轮端实际扭矩有效状态";
+CM_ SG_ 433 BrkgRgnMaxWhlVldSts "制动能量回收轮端允许最大扭矩有效状态";
+CM_ SG_ 433 BrkgRgnMaxWhl "制动能量回收轮端允许最大扭矩";
+CM_ SG_ 433 VcuMbRgnWhl "制动能量回收轮端实际扭矩";
+CM_ SG_ 433 VcuVehicleType "车辆类型";
+CM_ SG_ 433 VcuTrlrModActvSts "拖车模式激活状态";
+CM_ SG_ 433 VcuCrpFctSts "VCU蠕行功能状态";
+CM_ SG_ 433 VcuObdType "OBD类型";
+CM_ SG_ 433 VcuDecToStopReq "VCU停车请求";
+CM_ SG_ 433 VcuTarGearPosn "目标档位";
+CM_ SG_ 433 VcuSimnEpbSwtStsVld "模拟EPB开关状态有效";
+CM_ SG_ 433 VcuSimnEpbSwtSts "模拟EPB开关状态";
+CM_ SG_ 433 VcuPfccCdn "永久故障清除条件";
+CM_ SG_ 433 VcuWarmCycl "暖机循环1";
+CM_ SG_ 433 VcuDrvCycl "驾驶循环1";
+CM_ SG_ 433 VcuEpbReqVld "VCU电子手刹请求有效";
+CM_ SG_ 433 VcuEpbReq "VCU电子手刹请求";
+CM_ SG_ 433 VcuCalcnAccrPedlPosnVld "虚拟加速踏板位置有效";
+CM_ SG_ 433 VcuAccrPedlPosnVld "加速踏板实际位置有效";
+CM_ SG_ 433 VcuCalcnAccrPedlPosn "虚拟加速踏板位置";
+CM_ SG_ 433 VcuAccrPedlPosn "加速踏板实际位置";
+CM_ SG_ 433 VcuAccrMod "加速模式";
+CM_ SG_ 433 ReMotSpdVld "后电机转速有效位";
+CM_ SG_ 433 ReMotSpd "后电机转速";
+CM_ SG_ 433 VcuReWhlActTo "后轴真实轮端扭矩";
+CM_ SG_ 433 VcuReWhlReqTo "后轴需求轮端扭矩";
+CM_ SG_ 433 VcuReWhlReqTqVld "后轴需求轮端扭矩有效";
+CM_ SG_ 433 VcuReWhlActTqVld "后轴真实轮端扭矩有效";
+CM_ SG_ 433 VcuRdySts "整车可行驶状态";
+CM_ SG_ 433 VcuGearPosn "整车实际档位";
+CM_ SG_ 433 VcuVehGearPosnVld "整车实际档位有效";
+CM_ BO_ 450 "ESP自身相关参数";
+CM_ SG_ 450 EspCrcChk1C2 "1C2帧报文校验";
+CM_ SG_ 450 EspCycCntr1C2 "1C2帧报文0-15计数";
+CM_ SG_ 450 EspHydBrkReqTq "液压制动需求扭矩";
+CM_ SG_ 450 EspDrvrBrkReqTq "驾驶员制动需求扭矩";
+CM_ SG_ 450 EspCycChk1C2Seg6 "1C2帧seament6报文校验";
+CM_ SG_ 450 EspCycCntr1C2Seg6 "1C2帧seament6报文计数";
+CM_ SG_ 450 MbRgnTarWhl "制动能量回收轮端目标扭矩";
+CM_ SG_ 450 EspWrng "Esp警示信号";
+CM_ SG_ 450 EspVdcActvSts "VDC激活状态";
+CM_ SG_ 450 MbRgnTarWhlQlfr "制动能量回收轮端目标扭矩有效状态";
+CM_ SG_ 450 EspMilReq "ESPMIL请求";
+CM_ SG_ 450 EspAvhErr "AVH故障";
+CM_ SG_ 450 EspHbbFctSts "HBB工作状态";
+CM_ SG_ 450 EspHbbActSts "HBB激活状态";
+CM_ SG_ 450 EspCdpAvl "CDP功能可用";
+CM_ SG_ 450 EspCdpActv "CDP功能激活";
+CM_ SG_ 450 EspClrDiagInfo "ESP清故障信息";
+CM_ SG_ 450 EspSysSts "Esp系统状态";
+CM_ SG_ 450 EspBrkLiOnReq "Esp制动灯点亮请求";
+CM_ SG_ 450 EspBrkSysTOver "制动系统过温报警";
+CM_ SG_ 450 EspCycChk1C2Seg5 "1C2帧seament5报文校验";
+CM_ SG_ 450 EspEpbReqVld "Esp电子手刹请求有效";
+CM_ SG_ 450 EspEpbReq "Esp电子手刹请求";
+CM_ SG_ 450 EspCycCntr1C2Seg5 "1C2帧seament5报文计数";
+CM_ SG_ 450 EspAVH_off "AVH功能状态";
+CM_ SG_ 450 EspHHCActive "HHC激活状态";
+CM_ SG_ 450 EspDragTqCtrlAvl "拖拽扭矩控制可用";
+CM_ SG_ 450 EspAutoHoldAvl "AutoHold功能可用";
+CM_ SG_ 450 EspAutoHoldStb "AutoHold功能待用";
+CM_ SG_ 450 EspAutoHoldActvSts "AutoHold功能状态";
+CM_ SG_ 450 EspVehStandstill "车辆静止";
+CM_ SG_ 450 EspReWhlIncTarTq "后轴增扭轮端扭矩";
+CM_ SG_ 450 EspCycChk1C2Seg4 "1C2帧seament4报文校验";
+CM_ SG_ 450 EspYawAgSpdVld "横摆角速度有效位";
+CM_ SG_ 450 EspCycCntr1C2Seg4 "1C2帧seament4报文计数";
+CM_ SG_ 450 EspYawAgSpd "横摆角速度";
+CM_ SG_ 450 EspReWhlDecTarTq "后轴降扭轮端扭矩";
+CM_ SG_ 450 EspCycChk1C2Seg3 "1C2帧seament3报文校验";
+CM_ SG_ 450 EspCycCntr1C2Seg3 "1C2帧seament3报文计数";
+CM_ SG_ 450 WhlSpdReLePls "左后轮速脉冲";
+CM_ SG_ 450 WhlSpdReRiPls "右后轮速脉冲";
+CM_ SG_ 450 WhlSpdFrntRiPls "右前轮速脉冲";
+CM_ SG_ 450 WhlSpdFrntLePls "左前轮速脉冲";
+CM_ SG_ 450 EspCycChk1C2Seg2 "1C2帧seament2报文校验";
+CM_ SG_ 450 ESP_ASAOffset "转向角度补偿值";
+CM_ SG_ 450 EspCycCntr1C2Seg2 "1C2帧seament2报文计数";
+CM_ SG_ 450 WhlSpdLeFrntData "左前轮速信号";
+CM_ SG_ 450 WhlSpdLeFrntDataVld "左前轮速信号数据有效";
+CM_ SG_ 450 WhlSpdLeFrntDir "左前轮方向信号";
+CM_ SG_ 450 WhlSpdRiFrntData "右前轮速信号";
+CM_ SG_ 450 WhlSpdRiFrntDataVld "右前轮速数据有效";
+CM_ SG_ 450 WhlSpdRiFrntDir "右前轮方向信号";
+CM_ SG_ 450 EspCycChk1C2Seg1 "1C2帧seament1报文校验";
+CM_ SG_ 450 EspCycCntr1C2Seg1 "1C2帧seament1报文计数";
+CM_ SG_ 450 EspVehSpd "车速信号";
+CM_ SG_ 450 EspVehSpdVld "车速有效";
+CM_ SG_ 450 EspLgtAccel "纵向加速度";
+CM_ SG_ 450 EspLgtAccelVld "纵向加速度有效位";
+CM_ SG_ 450 EspEbdFailr "EBD故障";
+CM_ SG_ 450 EspEbdActvSts "EBD激活状态";
+CM_ SG_ 450 EspMstCylBrkP "制动主缸压力信号";
+CM_ SG_ 450 EspMstCylBrkPVld "制动主缸压力信号有效";
+CM_ SG_ 450 EspAbsFailr "ABS故障";
+CM_ SG_ 450 EspAbsActv "ABS激活";
+CM_ SG_ 450 EspCycChk1C2Seg0 "1C2帧seament0报文校验";
+CM_ SG_ 450 EspActvSts "ESP激活状态";
+CM_ SG_ 450 EspFctOpenSts "ESP功能开启状态";
+CM_ SG_ 450 EspTcsFail "TCS/ESP故障";
+CM_ SG_ 450 EspTcsActvSts "TCS激活状态";
+CM_ SG_ 450 EspCvcCntr1C2Sea0 "1C2帧seament0报文计数";
+CM_ SG_ 450 EspLatAccel "横向加速度";
+CM_ SG_ 450 EspLatAccelVld "横向加速度有效位";
+CM_ SG_ 450 EspReWhlDecTarTqActv "后轴降扭激活标志位";
+CM_ SG_ 450 EspReWhlIncTarTqActv "后轴增扭激活标志位";
+CM_ SG_ 450 WhlSpdLeReData "左后轮轮速信号";
+CM_ SG_ 450 WhlSpdLeReDataVld "左后轮数据有效";
+CM_ SG_ 450 WhlSpdLeReDir "左后轮方向信号";
+CM_ SG_ 450 WhlSpdRiReData "右后轮轮速信号";
+CM_ SG_ 450 WhlSpdRiReDataVld "右后轮数据有效";
+CM_ SG_ 450 WhlSpdRiReDir "右后轮方向信号";
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_ BO_  "CANFD_BRS" ENUM  "0","1";
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "CANFD_BRS" "1";
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_ "BusType" "CAN FD";
+BA_ "DBName" "SL03_V10_20230512";
+BA_ "VFrameFormat" BO_ 962 14;
+BA_ "VFrameFormat" BO_ 680 14;
+BA_ "VFrameFormat" BO_ 853 14;
+BA_ "VFrameFormat" BO_ 775 14;
+BA_ "VFrameFormat" BO_ 609 14;
+BA_ "VFrameFormat" BO_ 80 14;
+BA_ "VFrameFormat" BO_ 517 14;
+BA_ "VFrameFormat" BO_ 722 14;
+BA_ "VFrameFormat" BO_ 648 14;
+BA_ "VFrameFormat" BO_ 384 14;
+BA_ "VFrameFormat" BO_ 978 14;
+BA_ "VFrameFormat" BO_ 759 14;
+BA_ "VFrameFormat" BO_ 1738 14;
+BA_ "VFrameFormat" BO_ 1706 14;
+BA_ "VFrameFormat" BO_ 1526 14;
+BA_ "VFrameFormat" BO_ 1492 14;
+BA_ "VFrameFormat" BO_ 523 14;
+BA_ "VFrameFormat" BO_ 466 14;
+BA_ "VFrameFormat" BO_ 706 14;
+BA_ "VFrameFormat" BO_ 580 14;
+BA_ "VFrameFormat" BO_ 433 14;
+BA_ "VFrameFormat" BO_ 450 14;
+VAL_ 962 EspEpbReqAvl 1 "available" 0 "Not available" ;
+VAL_ 962 EpbCdpReq 1 "request" 0 "Not request" ;
+VAL_ 962 EpbSts 4 "unknown" 3 "both brakes locking" 2 "both brakes releasing" 1 "both brakes applied" 0 "both brakes released" ;
+VAL_ 962 EpbFailrSts 3 "error" 2 "Not defined" 1 "Not defined" 0 "No error" ;
+VAL_ 680 TmsAcEnvtlTVld 1 "Invalid" 0 "Valid" ;
+VAL_ 775 ACC_ACCEPBrequest 1 "Invalid" 0 "No Request" ;
+VAL_ 80 SrsDrvrBucSwtSts 3 "Not used" 2 "Not used" 1 "Unbuckled" 0 "Buckled" ;
+VAL_ 722 CdcBrkPedlModSet 3 "Reserved" 2 "运动模式" 1 "舒适模式" 0 "No Request" ;
+VAL_ 722 CdcEspFctSet 3 "Reserved" 2 "On" 1 "Off" 0 "No Request" ;
+VAL_ 648 BcmPwrStsFb 3 "Start" 2 "ON" 1 "FBLPower" 0 "OFF" ;
+VAL_ 648 BdcDrvrSts 1 "有人" 0 "无人" ;
+VAL_ 648 BcmDrvrDoorSts 1 "Open" 0 "Close" ;
+VAL_ 759 TboxLocalTiVld 1 "Invalid" 0 "Valid" ;
+VAL_ 1526 IbHwVers6 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbHwVers5 46 "." ;
+VAL_ 1526 IbHwVers4 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbHwVers3 46 "." ;
+VAL_ 1526 IbHwVers2 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbHwVers1 87 "W" ;
+VAL_ 1526 IbHwVers0 72 "H" ;
+VAL_ 1526 IbSwVers6 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbSwVers5 46 "." ;
+VAL_ 1526 IbSwVers4 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbSwVers3 46 "." ;
+VAL_ 1526 IbSwVers2 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1526 IbSwVers1 87 "W" ;
+VAL_ 1526 IbSwVers0 83 "S" ;
+VAL_ 1492 EspSwVers6 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1492 EspSwVers5 46 "." ;
+VAL_ 1492 EspSwVers4 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1492 EspSwVers3 46 "." ;
+VAL_ 1492 EspSwVers2 75 "K" 74 "J" 73 "I" 72 "H" 71 "G" 70 "F" 69 "E" 68 "D" 67 "C" 66 "B" 65 "A" 57 "9" 56 "8" 55 "7" 54 "6" 53 "5" 52 "4" 51 "3" 50 "2" 49 "1" 48 "0" ;
+VAL_ 1492 EspSwVers1 87 "W" ;
+VAL_ 1492 EspSwVers0 83 "s" ;
+VAL_ 523 ESP_QDCACC 3 "reserved" 2 "reserved" 1 "error" 0 "No error" ;
+VAL_ 523 ESP_AWBavailable 1 "Available" 0 "Not Available" ;
+VAL_ 523 ESP_BrakeOverHeatBrakeDiscTemp 1 "temp too high" 0 "not high" ;
+VAL_ 523 ESP_CDD_Active 1 "Active" 0 "not Active" ;
+VAL_ 523 ESP_CDD_Available 1 "Available" 0 "Not Available" ;
+VAL_ 523 ESP_BrakeForce 1 "have brake force" 0 "no brake force" ;
+VAL_ 523 ESP_ABAactive 1 "Active" 0 "not Active" ;
+VAL_ 523 ESP_ABAavailable 1 "Available" 0 "Not Available" ;
+VAL_ 523 ESP_PrefillActive 1 "Active" 0 "not Active" ;
+VAL_ 523 ESP_PrefillAvailable 1 "Available" 0 "Not Available" ;
+VAL_ 523 ESP_AEBAvailable 1 "Available" 0 "Not Available" ;
+VAL_ 523 ESP_AEBdecActive 1 "Active" 0 "not Active" ;
+VAL_ 523 ESP_AWBactive 1 "Active" 0 "not Active" ;
+VAL_ 466 EspMstCvlTarVolFlowExtVld 2 "ERREmergencyBA" 1 "ERR" 0 "OFF" ;
+VAL_ 466 ABSActiveIB 1 "ABSactive" 0 "noABS" ;
+VAL_ 466 EspMstCylTarBrkPVld 2 "Invalid" 1 "Normal" 0 "Not initialized" ;
+VAL_ 466 EspFBIndngActv 2 "Active" 1 "Hold" 0 "Inactive" ;
+VAL_ 466 EspVirtMstCylTarBrkPVld 2 "Invalid" 1 "Normal" 0 "Not initialized" ;
+VAL_ 466 EspMstCylBrkPVldIB 2 "Invalid" 1 "Normal" 0 "Not initialized" ;
+VAL_ 466 EspVehSpdVldIB 2 "Invalid" 1 "Normal" 0 "Not initialized" ;
+VAL_ 706 IBMstCyRunoutPVld 2 "Invalid" 1 "Normal
+
+" 0 "Not Initialized
+
+" ;
+VAL_ 706 IBFBldngPotlVld 2 "Invalid" 1 "Normal
+
+" 0 "Not Initialized
+
+" ;
+VAL_ 706 IBResiPRednMod 5 "待定" 4 "HoldLowPressure
+
+" 3 "Suction
+
+" 2 "Hold
+
+" 1 "Preload
+
+" 0 "Passive
+
+" ;
+VAL_ 706 IBeBDiagActv 1 "激活Active" 0 "没有激活Inactive
+
+" ;
+VAL_ 706 IBExtBrkReqAvl 2 "Available" 1 "Not available
+
+" 0 "Not Initialized
+
+" ;
+VAL_ 706 IBExtBrkReqActv 1 "ActiveorDriverDominates" 0 "not ActiveorDriverDominates
+
+" ;
+VAL_ 706 IBHBCReq 1 "Requested" 0 "No Request
+
+" ;
+VAL_ 706 IBBrkPedlTrvlActVld 2 "无效Invalid" 1 "Normal
+
+" 0 "没有初始化Not Initialized
+
+" ;
+VAL_ 706 iBoosterMilReq 1 "request" 0 "Not request
+
+" ;
+VAL_ 706 IBBrkPedlModSts 3 "Reserved" 2 "Reserved
+
+" 1 "运动模式
+
+" 0 "舒适模式
+
+" ;
+VAL_ 706 iBoosterClrDiagInfo 4 "待定" 3 "iBooster has cleared Diag Info" 2 "iBooster请求EMS清除诊断信息
+
+" 1 "Not used
+
+" 0 "Normal
+
+" ;
+VAL_ 706 IBBrkPedlModSwtAvl 1 "可用available" 0 "不可用Not available
+
+" ;
+VAL_ 706 IbBrkPedlTrvlDrvrVld 2 "无效Invalid" 1 "Normal
+
+" 0 "没有初始化Not Initialized
+
+" ;
+VAL_ 706 IbBrkLiOnReq 1 "请求制动灯" 0 "无请求制动灯" ;
+VAL_ 706 IbWrng 6 "待定" 5 "booster Reduced" 4 "Stand alone" 3 "booster fail" 2 "Diag" 1 "int" 0 "No.." ;
+VAL_ 706 IbBrkPedlStsGbVld 2 "无效" 1 "Normal" 0 "没有初始化" ;
+VAL_ 706 IbBrkPedlStsGb 1 "制动已踩下" 0 "制动未踩下" ;
+VAL_ 580 ACC_AEBCtrlType 6 "RCTB(后向横向AEB)" 5 "FCTB(前向横向AEB)" 4 "EBA(制动辅助)" 3 "AEBCyclist(AEB骑行者)" 2 "AEBVRU(AEB行人)" 1 "AEBC&U(AEB车辆)" 0 "No request" ;
+VAL_ 580 ACC_AWBActive 1 "active" 0 "not active" ;
+VAL_ 580 ACC_PrefillActive 1 "active" 0 "not active" ;
+VAL_ 580 ACC_AEBVehilceHoldReq 1 "hold" 0 "No hold" ;
+VAL_ 580 ACC_AEBActive 1 "active" 0 "not active" ;
+VAL_ 580 ACC_ABAlevel 3 "level3" 2 "level2" 1 "level1" 0 "level0" ;
+VAL_ 580 ACC_ABAActive 1 "active" 0 "not active" ;
+VAL_ 580 ACC_AWBlevel 5 "level5" 4 "level4" 3 "level3" 2 "level2" 1 "level1" 0 "no level" ;
+VAL_ 580 ACC_Driveoff_Request 1 "request" 0 "No request" ;
+VAL_ 580 ACC_ACCMode 6 "Stand Wait mode" 5 "Override" 4 "Brake Only mode" 3 "Active Control mode" 2 "Standby mode" 1 "Passive mode" 0 "Off mode" ;
+VAL_ 580 ACC_CDDActive 1 "active" 0 "not active" ;
+VAL_ 580 ACC_DecToStop 1 "demand" 0 "no demand" ;
+VAL_ 433 VcuMbRgnWhlVldSts 2 "故障:Faulty" 1 "一般:Normal
+
+" 0 "未初始化:Notintialized
+
+" ;
+VAL_ 433 BrkgRgnMaxWhlVldSts 2 "故障:Faulty" 1 "一般:Normal
+
+" 0 "未初始化:Notintialized
+
+" ;
+VAL_ 433 VcuVehicleType 2 "EV" 1 "Hybrid
+
+" 0 "Combustion Engine
+
+" ;
+VAL_ 433 VcuTrlrModActvSts 3 "Reserved" 2 "激活:active
+
+" 1 "未激活:not Active
+
+" 0 "无效:Invalid
+
+" ;
+VAL_ 433 VcuCrpFctSts 3 "Reserved" 2 "OFF
+
+" 1 "ON
+
+" 0 "无效:Invalid
+
+" ;
+VAL_ 433 VcuObdType 1 "CN6-OBD" 0 "Non-OBD
+
+" ;
+VAL_ 433 VcuDecToStopReq 1 "要求:demand" 0 "不要求:nodemand
+
+" ;
+VAL_ 433 VcuTarGearPosn 5 "预留" 4 "D档
+
+" 3 "N档
+
+" 2 "R档
+
+" 1 "P档
+
+" 0 "Invalid
+
+" ;
+VAL_ 433 VcuSimnEpbSwtStsVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuSimnEpbSwtSts 1 "apply" 0 "No Request
+
+" ;
+VAL_ 433 VcuPfccCdn 1 "激活:Achieved" 0 "没激活 Not Achieved
+
+" ;
+VAL_ 433 VcuWarmCycl 1 "请求:request" 0 "没请求 Not request
+
+" ;
+VAL_ 433 VcuDrvCycl 1 "请求:request" 0 "未请求 Not request
+
+" ;
+VAL_ 433 VcuEpbReqVld 1 "无效:Invalid" 0 "有效:Valid
+
+" ;
+VAL_ 433 VcuEpbReq 2 "释放:release" 1 "请求:apply
+
+" 0 "没请求:No Request
+
+" ;
+VAL_ 433 VcuCalcnAccrPedlPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuAccrPedlPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuAccrMod 3 "慢速:Slow" 2 "快速:Fast
+
+" 1 "一般:Normal
+
+" 0 "无效 Invalid
+
+" ;
+VAL_ 433 ReMotSpdVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuReWhlReqTqVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuReWhlActTqVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 433 VcuRdySts 1 "Ready" 0 "noReady
+
+" ;
+VAL_ 433 VcuGearPosn 5 "reserved" 4 "D档" 3 "N档
+
+" 2 "R档
+
+" 1 "P档
+
+" 0 "无效 Invalid
+
+" ;
+VAL_ 433 VcuVehGearPosnVld 1 "无效:Invalid" 0 "有效 Valid
+
+" ;
+VAL_ 450 EspWrng 7 "ABSfailmorethan10h" 6 "HBBfailmorethan10h" 5 "Netfail&HBCfail" 4 "HBCfail&HBCrequest" 3 "Netfail" 2 "HBCfail" 1 "HBBfail&HBCRequest" 0 "Normal" ;
+VAL_ 450 EspVdcActvSts 1 "Active" 0 "not Active" ;
+VAL_ 450 MbRgnTarWhlQlfr 2 "Faulty" 1 "Normal" 0 "Not initialized" ;
+VAL_ 450 EspMilReq 1 "request" 0 "not request" ;
+VAL_ 450 EspAvhErr 1 "Error" 0 "no Error" ;
+VAL_ 450 EspHbbFctSts 3 "HBBDisabled" 2 "HBBFailure" 1 "HBBFailedBoost" 0 "HBBStandby" ;
+VAL_ 450 EspHbbActSts 1 "Active" 0 "not Active" ;
+VAL_ 450 EspCdpAvl 1 "Available" 0 "Not Available" ;
+VAL_ 450 EspCdpActv 1 "Active" 0 "not Active" ;
+VAL_ 450 EspClrDiagInfo 3 "ESP has clr Diag Info" 2 "ESP req EMS to clear Diag Info" 1 "Not Used" 0 "Normal" ;
+VAL_ 450 EspSysSts 3 "reserved" 2 "postrun" 1 "normal" 0 "Not initialized" ;
+VAL_ 450 EspBrkLiOnReq 3 "signal Not avaliable" 2 "Not used" 1 "brakelight ON" 0 "Not request" ;
+VAL_ 450 EspBrkSysTOver 1 "Description for the value '0x1'" 0 "normal" ;
+VAL_ 450 EspEpbReqVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 EspEpbReq 3 "Lock brake request" 2 "Release brake" 1 "No Request" 0 "Not Initialized" ;
+VAL_ 450 EspAVH_off 1 "Close" 0 "Open" ;
+VAL_ 450 EspHHCActive 1 "Active" 0 "not Active" ;
+VAL_ 450 EspDragTqCtrlAvl 1 "Available" 0 "Not Available" ;
+VAL_ 450 EspAutoHoldAvl 1 "Available" 0 "Not Available" ;
+VAL_ 450 EspAutoHoldStb 1 "Standby" 0 "NoStandby" ;
+VAL_ 450 EspAutoHoldActvSts 1 "Active" 0 "not Active" ;
+VAL_ 450 EspVehStandstill 1 "StandStill" 0 "not StandStill" ;
+VAL_ 450 EspYawAgSpdVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 WhlSpdLeFrntDataVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 WhlSpdLeFrntDir 3 "Invalid" 2 "Standstill" 1 "Backward" 0 "Forward" ;
+VAL_ 450 WhlSpdRiFrntDataVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 WhlSpdRiFrntDir 3 "Invalid" 2 "Standstill" 1 "Backward" 0 "Forward" ;
+VAL_ 450 EspVehSpdVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 EspLgtAccelVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 EspEbdFailr 1 "Error" 0 "no Error" ;
+VAL_ 450 EspEbdActvSts 1 "Active" 0 "not Active" ;
+VAL_ 450 EspMstCylBrkPVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 EspAbsFailr 1 "Error" 0 "no Error" ;
+VAL_ 450 EspAbsActv 1 "Active" 0 "not Active" ;
+VAL_ 450 EspActvSts 1 "Active" 0 "not Active" ;
+VAL_ 450 EspFctOpenSts 1 "On" 0 "Off" ;
+VAL_ 450 EspTcsFail 1 "Error" 0 "no Error" ;
+VAL_ 450 EspTcsActvSts 1 "Active" 0 "not Active" ;
+VAL_ 450 EspLatAccelVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 EspReWhlDecTarTqActv 1 "Active" 0 "not Active" ;
+VAL_ 450 EspReWhlIncTarTqActv 1 "Active" 0 "not Active" ;
+VAL_ 450 WhlSpdLeReDataVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 WhlSpdLeReDir 3 "Invalid" 2 "Standstill" 1 "Backward" 0 "Forward" ;
+VAL_ 450 WhlSpdRiReDataVld 1 "Invalid" 0 "Valid" ;
+VAL_ 450 WhlSpdRiReDir 3 "Invalid" 2 "Standstill" 1 "Backward" 0 "Forward" ;
+

@@ -1,0 +1,164 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+VAL_TABLE_ ActiveStatus 1 "Active" 0 "Not active" ;
+VAL_TABLE_ FailStatus 1 "Error" 0 "No error" ;
+VAL_TABLE_ ValidData 1 "Not valid" 0 "Valid" ;
+VAL_TABLE_ State 2 "not initialized" 1 "invalid" 0 "valid" ;
+
+
+BO_ 554 SAS_22Ah: 8 Vector__XXX
+ SG_ SASInternalStsFlg : 28|5@0+ (1,0) [0|31] "" Vector__XXX
+ SG_ SASTrimmingSts : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SASCalibrationSts : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SASFailureSts : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SteerWheelRotSpd : 23|8@0+ (4,0) [0|1016] "" Vector__XXX
+ SG_ SteeringWheelAng : 7|16@0- (0.1,0) [-780|780] "" Vector__XXX
+
+BO_ 552 ESP_228h: 8 Vector__XXX
+ SG_ MMotRedSlow : 35|12@0+ (1,-2047) [-2047|2047] "" Vector__XXX
+ SG_ MMotRedFast : 31|12@0+ (1,-2047) [-2047|2047] "" Vector__XXX
+ SG_ MMotInc : 11|12@0+ (1,-2047) [-2047|2047] "" Vector__XXX
+ SG_ GearHoldRequestInvalid : 15|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Basc : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMsr : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TCSCtlActive : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VDCCtlActive : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESPFault : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESPActiveLampInfo : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Pala_ESPONOffLamp : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GearHoldRequest : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 544 ESP_220h: 8 Vector__XXX
+ SG_ BrakeLightIlluminate : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CDPAvailable : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CDPActive : 45|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingRequestToEPB : 44|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ AVHAvailalbe : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AVHStandby : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AVHStatus : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 537 ESP_219h: 8 Vector__XXX
+ SG_ ESP_VLC_IntnlTgtAcc : 47|8@0+ (0.05,-7) [-7|5.75] "m/s2" Vector__XXX
+ SG_ ESP_VLC_Fail : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_VLC_Available : 37|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_VLC_Active : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_BrakeTempTooHigh : 34|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_Vehiclestandstill : 33|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_HillHoldControlActive : 22|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_BrakePressureValid : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESP_BrakePressure : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ESP_RRWheelDirection : 7|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_RLWheelDirection : 5|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_FRWheelDirection : 3|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ ESP_FLWheelDirection : 1|2@0+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 536 ESP_218h: 8 Vector__XXX
+ SG_ CheckSum_ESP : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RollingCounter_ESP : 31|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ VehicleSpeed : 15|13@0+ (0.05625,0) [0|360] "km/h" Vector__XXX
+ SG_ VehicleSpeedValid : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBDFailStatus : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ABSFailStatus : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ABSActiveStatus : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 520 ESP_208h: 8 Vector__XXX
+ SG_ Wheel_Speed_FL_Data : 52|13@0+ (0.05625,0) [0|360] "km/h" Vector__XXX
+ SG_ Wheel_Speed_FL_Valid_Data : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Wheel_Speed_FR_Data : 36|13@0+ (0.05625,0) [0|360] "km/h" Vector__XXX
+ SG_ Wheel_Speed_FR_Valid_Data : 39|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Wheel_Speed_RL_Data : 20|13@0+ (0.05625,0) [0|360] "km/h" Vector__XXX
+ SG_ Wheel_Speed_RL_Valid_Data : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Wheel_Speed_RR_Data : 4|13@0+ (0.05625,0) [0|360] "km/h" Vector__XXX
+ SG_ Wheel_Speed_RR_Valid_Data : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 289 ESP_121h: 8 Vector__XXX
+ SG_ YRS2_Checksum : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ YRS2_RollingCounter : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ Left_DrivenWhlPulseCounter : 43|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Right_DrivenWhlPulseCounter : 35|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Left_NotDrivenWhlPulseCounter : 27|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ Right_NotDrivenWhlPulseCounter : 19|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ YRS_LongitSensorState : 23|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ YRS_LongitAcce : 7|16@0+ (0.0001,-4.18) [-4.1768|4.1765] "" Vector__XXX
+
+BO_ 288 ESP_120: 8 Vector__XXX
+ SG_ YRS1_Checksum : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ YRS1_RollingCounter : 55|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ YRS_LateralSensorState : 39|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ YRS_YawRateSensorState : 35|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ YRS_YawRate : 23|16@0+ (0.005,-164) [-163.84|163.83] "°/s" Vector__XXX
+ SG_ YRS_LateralAcce : 7|16@0+ (0.000127465,-4.18) [-4.18|4.173418775] "g" Vector__XXX
+
+
+
+CM_ SG_ 520 Wheel_Speed_FL_Data "前左轮速";
+CM_ SG_ 520 Wheel_Speed_FL_Valid_Data "前左轮速状态";
+CM_ SG_ 520 Wheel_Speed_FR_Data "前右轮速";
+CM_ SG_ 520 Wheel_Speed_FR_Valid_Data "前右轮速状态";
+CM_ SG_ 520 Wheel_Speed_RL_Data "后左轮速";
+CM_ SG_ 520 Wheel_Speed_RL_Valid_Data "后左轮速状态";
+CM_ SG_ 520 Wheel_Speed_RR_Data "后右轮速";
+CM_ SG_ 520 Wheel_Speed_RR_Valid_Data "后右轮速状态";
+CM_ SG_ 289 YRS2_Checksum "校验";
+CM_ SG_ 289 YRS2_RollingCounter "消息计数器";
+CM_ SG_ 289 Left_DrivenWhlPulseCounter "左侧驱动轮脉冲计数值";
+CM_ SG_ 289 Right_DrivenWhlPulseCounter "右侧驱动轮脉冲计数值";
+CM_ SG_ 289 Left_NotDrivenWhlPulseCounter "左侧非驱动轮脉冲计数值";
+CM_ SG_ 289 Right_NotDrivenWhlPulseCounter "右侧非驱动轮脉冲计数值";
+CM_ SG_ 289 YRS_LongitSensorState "指示纵向传感器的状态";
+CM_ SG_ 289 YRS_LongitAcce "指示纵向加速度";
+CM_ SG_ 288 YRS1_Checksum "校验";
+CM_ SG_ 288 YRS1_RollingCounter "消息计数器";
+CM_ SG_ 288 YRS_LateralSensorState "指示横向传感器的状态";
+CM_ SG_ 288 YRS_YawRateSensorState "指示偏航率传感器的状态";
+CM_ SG_ 288 YRS_YawRate "指示偏航率";
+CM_ SG_ 288 YRS_LateralAcce "指示横向加速度";
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "BusType" "CAN";
+VAL_ 536 VehicleSpeedValid 1 "Not valid" 0 "Valid" ;
+VAL_ 536 EBDFailStatus 1 "Error" 0 "No error" ;
+VAL_ 536 ABSFailStatus 1 "Error" 0 "No error" ;
+VAL_ 536 ABSActiveStatus 1 "Active" 0 "Not active" ;
+VAL_ 520 Wheel_Speed_FL_Valid_Data 1 "Not valid" 0 "Valid" ;
+VAL_ 520 Wheel_Speed_FR_Valid_Data 1 "Not valid" 0 "Valid" ;
+VAL_ 520 Wheel_Speed_RL_Valid_Data 1 "Not valid" 0 "Valid" ;
+VAL_ 520 Wheel_Speed_RR_Valid_Data 1 "Not valid" 0 "Valid" ;
+VAL_ 288 YRS_LateralSensorState 2 "not initialized" 1 "invalid" 0 "valid" ;
+VAL_ 288 YRS_YawRateSensorState 2 "not initialized" 1 "invalid" 0 "valid" ;
+
